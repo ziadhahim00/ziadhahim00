@@ -23,6 +23,11 @@ A 3D browser game about the machines NASA left on the Moon and Mars, built by a 
 
 **More projects:** [Book Tracker](https://github.com/ziadhahim00/book-tracker) (Python) · [School Management System](https://github.com/ziadhahim00/school-management-system-java) (Java)
 
+## Achievements
+
+**Gold Medal, Security and Innovation Fair (SAIF 2026)** · Quanta, team project<br>
+[Islamic University of Madinah announcement (Arabic)](https://iu.edu.sa/news14486117)
+
 ## Skills
 
 | Area | Used in the projects above |
